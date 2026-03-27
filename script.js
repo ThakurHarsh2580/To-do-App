@@ -25,7 +25,7 @@ addBtn.addEventListener("click", (e) => {
 
     const deleteImg = document.createElement("img");
     deleteImg.classList.add("delete-btn");
-    deleteImg.src = "../graphics/delete-svgrepo-com.svg"
+    deleteImg.src = "./graphics/delete-svgrepo-com.svg"
     
 
     taskLeft.append(checkBox);
