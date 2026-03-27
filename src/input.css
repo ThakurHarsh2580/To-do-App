@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Trispace:wght@100..800&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  input[type="checkbox"] {
+    @apply size-6 shrink-0 cursor-pointer;
+  }
+}
+
+@layer components{
+    .theme-dark{
+        @apply bg-black text-white;
+    }
+    .theme-light{
+        @apply bg-white text-black;
+    }
+    .add-btn{
+        @apply bg-white/10 backdrop-blur-xl whitespace-nowrap p-2 rounded cursor-pointer hover:bg-white/30 hover:scale-105 transition delay-100 hover:text-red-500;
+    }
+    .task-container{
+        @apply  bg-white/10 flex items-center justify-between rounded px-4 py-2;
+    }
+    .task-left{
+        @apply flex items-center gap-4 *:list-none w-[90%];
+    }
+    .delete-btn{
+        @apply size-10 cursor-pointer hover:scale-105 hover:text-red-500 transition;
+    }
+}
+
+@layer utilities {
+  .font-trispace {
+    font-family: 'Trispace', monospace;
+  }
+}

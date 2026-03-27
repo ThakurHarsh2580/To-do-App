@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO App</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="theme-dark font-trispace h-screen px-10 py-5">
+    <header class="flex justify-center">
+        <h1 class="font-bold text-4xl sm:text-5xl bg-white/20 rounded p-4">To Do</h1>
+    </header>
+    <p class="container mt-8 max-w-2xl mx-auto text-5xl">Let's Design Our Today!</p>
+    <section id="input-container" class="container max-w-2xl flex items-center mx-auto gap-6 bg-white/20 backdrop-blur-xl my-10 py-2 px-4 rounded">
+        <input id="task-input" class="outline-none border border-gray-600 rounded p-2 w-full" type="text" name="task" placeholder="Enter Task">
+        <button id="add-btn" class="add-btn">Add Task</button>
+    </section>
+
+    <h1 class="container max-w-5xl mx-auto font-semibold mb-2 text-3xl">Tasks</h1><hr>
+
+    <section id="task-list" class="container mx-auto flex flex-col max-w-5xl backdrop-blur-2xl gap-2 mt-2">
+        
+        <div class="task-container">
+    
+            <div class="task-left">
+                <input type="checkbox">
+                <li class="task-text">Aaj Khatam Karna h Lorem ipsum dolor sit amet maxime aperiam soluta, asperiores, culpa repudiandae?</li>
+            </div>
+
+            <img src="/graphics/delete-svgrepo-com.svg" class="delete-btn" alt="">
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
