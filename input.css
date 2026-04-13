@@ -27,6 +27,9 @@
     .delete-btn{
         @apply size-10 cursor-pointer hover:scale-105 hover:text-red-500 transition;
     }
+    .edit-btn{
+        @apply size-7 cursor-pointer hover:scale-105 hover:text-red-500 transition;
+    }
 }
 
 @layer utilities {
