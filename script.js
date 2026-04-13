@@ -86,6 +86,9 @@ function saveTask(){
 }
 
 function showTask(){
-    taskList.innerHTML = localStorage.getItem("tasks");
+    const savedData = localStorage.getItem("tasks");
+    if (savedData) {
+        taskList.innerHTML = savedData;
+    }
 }
 showTask();
