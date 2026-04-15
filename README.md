@@ -8,7 +8,7 @@ and saving tasks using local storage.
 
 ------------------------------------------------------------------------
 
-## 🚀 Features
+## Features
 
 -   ➕ Add new tasks\
 -   ✏️ Edit existing tasks\
@@ -75,10 +75,10 @@ and saving tasks using local storage.
 
 ## 🔮 Future Improvements
 
--   Add due dates & reminders\
--   Drag and drop task reordering\
--   Dark mode 🌙\
--   Filter tasks (Completed / Pending)\
+-   Add due dates & reminders
+-   Drag and drop task reordering
+-   Dark mode 🌙
+-   Filter tasks (Completed / Pending)
 -   Backend integration
 
 ------------------------------------------------------------------------
